@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🐾 Aplicación CRUD de Mascotas
 
 Aplicación Android desarrollada en **Java** usando **Android Studio 2025** que permite registrar, visualizar y actualizar mascotas.  
@@ -91,3 +92,7 @@ app/
    Conectar un dispositivo físico o usar un emulador.
 
 4. **Presionar ▶️ Run en Android Studio.**
+=======
+# tarea-modulo-8
+Desarrollo de la actividad del modulo ocho de coursera
+>>>>>>> 557c8729e6a1da46b277bdaad95e487fe168dce5
